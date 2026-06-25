@@ -48,4 +48,4 @@ Through this project, I learned:
 
 ## 👩‍💻 Author
 
-Vana Rathore
+Vandana Rathore
